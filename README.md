@@ -87,6 +87,8 @@ About CS50W, as of November 2026:
 - **A free CS50 certificate** is available if you score at least 70% on each project, including the final project.
 - **edX also offers a paid verified certificate** for the course, and the paid **[Computer Science for Web Programming Professional Certificate](https://www.edx.org/professional-certificate/harvardx-computer-science-for-web-programming)** (HarvardX), which pairs CS50W with CS50's introduction to computer science. Check edX for the current price.
 
+To get to the course, open your web browser, click in the address bar at the top, type `cs50.harvard.edu/web` and press **Enter**. Its lectures and projects are listed on that page, and its own pages explain how to make the free edX account and submit projects.
+
 Either way, follow the same five steps from the other guides: learn a language, build small projects, learn its frameworks, build bigger projects with Git and GitHub, then build a portfolio and pursue your career. Learn in any order you like, but don't take on too much at once.
 
 ---
@@ -180,6 +182,8 @@ Watch it for the habits (deploying early, validating input, rate limiting, check
 - **Server Actions now cover much of what tRPC was for.** Next.js can call server code from forms and buttons with type safety built in (Section 6), so many new projects skip tRPC.
 
 The ideas behind T3 (TypeScript end to end, a typed database layer, only adding tools that solve a real problem) are still excellent. If you use the starter, update Next.js afterwards, or start from `create-next-app` and add the pieces yourself.
+
+Both starters are command-line tools: you run them in a terminal, such as PowerShell, and they make a new project folder after asking a few setup questions. The "Scaffold the app" step of [Building Firebase Apps in Google Antigravity IDE](https://github.com/ImmuneMoon/Building-Firebase-Apps-in-Google-Antigravity-IDE#scaffold-the-app) walks through `create-next-app`: how to open the terminal in the right folder, what the command and its parts mean, its questions, and what good and bad output look like. For `create-t3-app`, its [introduction page](https://create.t3.gg/en/introduction) gives the command and explains each choice.
 
 ---
 
@@ -329,6 +333,9 @@ Google's **Core Web Vitals** measure what users actually feel. A page passes eac
 INP replaced the older First Input Delay (FID) metric in 2024, so ignore tutorials that still talk about FID.
 
 To measure them, use [PageSpeed Insights](https://pagespeed.web.dev/) for a live site, and the **Performance** panel in Chrome DevTools while you work.
+
+- **PageSpeed Insights:** open your web browser, click in the address bar at the top, type `pagespeed.web.dev` and press **Enter**. Type or paste your live site's address into the box on the page and click **Analyze**. It takes a little while, then shows the three metrics above, for mobile and desktop. If it says there isn't enough real-user data for your site, which is common for new or small sites, read the lab results it shows underneath instead (unsure of the exact wording).
+- **Chrome DevTools:** in Chrome, open your page (your site, or your app running on your own PC), then press **F12** (or **Ctrl+Shift+I**) to open DevTools beside or below the page. Click the **Performance** tab along the top of DevTools. If you can't see it, click the **>>** arrow at the end of the tabs to show the hidden ones. The panel shows live LCP, CLS and INP for the page as you click around. Close DevTools with **F12** again when you're done.
 
 ### 9.2 What each layer can do
 
